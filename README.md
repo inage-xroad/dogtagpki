@@ -33,7 +33,10 @@ cd ~/xroad-pki-docker
 Crie `~/xroad-pki-docker/docker-compose.yml` com o conteúdo:
 
 ```yaml
+version: '3.8'
+
 services:
+
   pki-ca:
     build: ./pki-ca
     container_name: xroad-pki-ca
@@ -81,6 +84,7 @@ services:
 networks:
   pki:
     driver: bridge
+
 ```
 
 ---
